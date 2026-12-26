@@ -1137,7 +1137,7 @@ export default function App() {
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
                 <a
-                  href="/downloads/Xdimensions-index.html"
+                  href="./downloads/Xdimensions-index.html"
                   download="index.html"
                   className="px-3 py-2 rounded-xl bg-[#1F2A44] text-[#E8DCC8] hover:bg-[#2A3859] border border-[#C6A75E]/50 transition-colors flex items-center justify-center gap-1.5 text-[11px] font-mono font-semibold"
                 >
@@ -1145,7 +1145,7 @@ export default function App() {
                   <span>index.html</span>
                 </a>
                 <a
-                  href="/assets/aistudio/PV_MPPT_Boost_Report_197b3b10.pdf"
+                  href="./assets/aistudio/PV_MPPT_Boost_Report_197b3b10.pdf"
                   download="Xdimensions_PV_MPPT_Boost_Report.pdf"
                   className="px-3 py-2 rounded-xl bg-[#F4ECE0] text-[#1F2A44] hover:border-[#C6A75E] border border-[#1F2A44]/20 transition-colors flex items-center justify-center gap-1.5 text-[11px] font-mono"
                 >
@@ -1153,7 +1153,7 @@ export default function App() {
                   <span>Solar PDF</span>
                 </a>
                 <a
-                  href="/assets/aistudio/Projet_mod_lisation_et_simulation_d_une_chaine__olienne_027ab637.pdf"
+                  href="./assets/aistudio/Projet_mod_lisation_et_simulation_d_une_chaine__olienne_027ab637.pdf"
                   download="Xdimensions_Projet_Eolienne.pdf"
                   className="px-3 py-2 rounded-xl bg-[#F4ECE0] text-[#1F2A44] hover:border-[#C6A75E] border border-[#1F2A44]/20 transition-colors flex items-center justify-center gap-1.5 text-[11px] font-mono"
                 >

@@ -62,6 +62,7 @@ if (fs.existsSync(imgDir)) {
   for (const file of fs.readdirSync(imgDir)) {
     if (!file.endsWith('.webp')) continue;
     const b64 = fs.readFileSync(path.join(imgDir, file)).toString('base64');
+    imageMap[`./images/${file}`] = `data:image/webp;base64,${b64}`;
     imageMap[`/images/${file}`] = `data:image/webp;base64,${b64}`;
   }
 }

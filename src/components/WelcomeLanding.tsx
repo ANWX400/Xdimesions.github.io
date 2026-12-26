@@ -26,11 +26,11 @@ interface WelcomeLandingProps {
 }
 
 const CARD_IMAGES = {
-  video: '/images/portal-video.webp',
-  presentation: '/images/portal-presentation.webp',
-  simulation: '/images/portal-simulation.webp',
-  customSolar: '/images/portal-custom-solar.webp',
-  windFarm: '/images/portal-wind-farm.webp',
+  video: './images/portal-video.webp',
+  presentation: './images/portal-presentation.webp',
+  simulation: './images/portal-simulation.webp',
+  customSolar: './images/portal-custom-solar.webp',
+  windFarm: './images/portal-wind-farm.webp',
 };
 
 const WELCOME_COPY = {
@@ -565,7 +565,7 @@ export const WelcomeLanding: React.FC<WelcomeLandingProps> = ({
             <div className="flex flex-col items-stretch sm:items-end gap-2.5 shrink-0">
               <div className="flex flex-wrap items-center justify-center sm:justify-end gap-2">
                 <a
-                  href="/downloads/Xdimensions-index.html"
+                  href="./downloads/Xdimensions-index.html"
                   download="index.html"
                   className="px-3.5 py-2 rounded-xl bg-[#E8DCC8]/12 hover:bg-[#C6A75E] text-[#E8DCC8] hover:text-[#1F2A44] border border-[#C6A75E]/45 transition-colors flex items-center gap-1.5 text-[11px] font-mono font-semibold"
                 >
@@ -573,7 +573,7 @@ export const WelcomeLanding: React.FC<WelcomeLandingProps> = ({
                   <span>{copy.downloadHtml}</span>
                 </a>
                 <a
-                  href="/assets/aistudio/PV_MPPT_Boost_Report_197b3b10.pdf"
+                  href="./assets/aistudio/PV_MPPT_Boost_Report_197b3b10.pdf"
                   download="Xdimensions_PV_MPPT_Boost_Report.pdf"
                   className="px-3 py-2 rounded-xl bg-[#E8DCC8]/8 hover:bg-[#E8DCC8]/20 text-[#E8DCC8]/90 border border-[#E8DCC8]/20 transition-colors flex items-center gap-1.5 text-[11px] font-mono"
                 >
@@ -581,7 +581,7 @@ export const WelcomeLanding: React.FC<WelcomeLandingProps> = ({
                   <span>{copy.downloadSolarPdf}</span>
                 </a>
                 <a
-                  href="/assets/aistudio/Projet_mod_lisation_et_simulation_d_une_chaine__olienne_027ab637.pdf"
+                  href="./assets/aistudio/Projet_mod_lisation_et_simulation_d_une_chaine__olienne_027ab637.pdf"
                   download="Xdimensions_Projet_Eolienne.pdf"
                   className="px-3 py-2 rounded-xl bg-[#E8DCC8]/8 hover:bg-[#E8DCC8]/20 text-[#E8DCC8]/90 border border-[#E8DCC8]/20 transition-colors flex items-center gap-1.5 text-[11px] font-mono"
                 >
